@@ -1,0 +1,326 @@
+[
+  {
+    "id": 1,
+    "category": "Vägmärken",
+    "text": "Vad betyder detta vägmärke?",
+    "image": "/img/stop_sign1.png",
+    "options": ["Stopp – du måste stanna helt", "Väjningsplikt", "Parkering förbjuden"],
+    "correct": "Stopp – du måste stanna helt"
+  },
+  {
+    "id": 2,
+    "category": "Vägmärken",
+    "text": "Vad betyder detta märke?",
+    "image": "/img/speed_limit_50.png",
+    "options": ["Motorväg börjar", "Högsta tillåtna hastighet 50 km/h", "Rekommenderad hastighet 50 km/h"],
+    "correct": "Högsta tillåtna hastighet 50 km/h"
+  },
+  {
+    "id": 3,
+    "category": "Trafikregler",
+    "text": "Vad ska du göra när trafikljuset visar rött?",
+    "image": "/img/traffic_light_red.jpg",
+    "options": ["Sakta ner men kör vidare", "Stanna före stopplinjen", "Kör om det inte kommer någon"],
+    "correct": "Stanna före stopplinjen"
+  },
+  {
+    "id": 4,
+    "category": "Trafikregler",
+    "text": "Du kör 50 km/h och ser ett barn på trottoaren som verkar vilja springa ut. Vad gör du?",
+    "image": "",
+    "options": ["Håller samma hastighet", "Tutar för att varna", "Sänker farten och är beredd att stanna"],
+    "correct": "Sänker farten och är beredd att stanna"
+  },
+  {
+    "id": 5,
+    "category": "Säkerhet",
+    "text": "När är risken för bländning störst vid mörkerkörning?",
+    "image": "",
+    "options": ["När du möter bil med halvljus", "När du möter bil med helljus", "När det är gatubelysning"],
+    "correct": "När du möter bil med helljus"
+  },
+  {
+    "id": 6,
+    "category": "Miljö",
+    "text": "Vilket körsätt minskar bränsleförbrukningen mest?",
+    "image": "",
+    "options": ["Köra med högt varvtal", "Motorbromsa i tid", "Accelerera hårt och bromsa ofta"],
+    "correct": "Motorbromsa i tid"
+  },
+  {
+    "id": 7,
+    "category": "Fordonskännedom",
+    "text": "Vad händer om du kör med för lite luft i däcken?",
+    "image": "",
+    "options": ["Bilen drar mer bränsle", "Bromssträckan blir kortare", "Bilen får bättre väggrepp"],
+    "correct": "Bilen drar mer bränsle"
+  },
+  {
+    "id": 8,
+    "category": "Trafikregler",
+    "text": "Får du köra om strax före ett övergångsställe?",
+    "image": "/img/crosswalk.png",
+    "options": ["Ja, om ingen går över", "Nej, aldrig", "Ja, om du kör under 30 km/h"],
+    "correct": "Nej, aldrig"
+  },
+  {
+    "id": 9,
+    "category": "Säkerhet",
+    "text": "Vad bör du göra om du känner dig trött under körning?",
+    "image": "",
+    "options": ["Dricka kaffe och fortsätta köra", "Öppna fönstret", "Stanna och vila"],
+    "correct": "Stanna och vila"
+  },
+  {
+    "id": 10,
+    "category": "Miljö",
+    "text": "Vilken körning släpper ut minst koldioxid?",
+    "image": "",
+    "options": ["Jämn hastighet och plan körning", "Mycket gas och tvära inbromsningar", "Körning på låg växel med högt varvtal"],
+    "correct": "Jämn hastighet och plan körning"
+  },
+  {
+    "id": 11,
+    "category": "Fordonskännedom",
+    "text": "Vad gör du om motorlampan lyser gult?",
+    "image": "/img/engine_light.png",
+    "options": ["Ignorerar det", "Åker till verkstad snarast", "Stänger av motorn direkt på vägen"],
+    "correct": "Åker till verkstad snarast"
+  },
+  {
+    "id": 12,
+    "category": "Trafikregler",
+    "text": "Vad gäller vid väjningsplikt?",
+    "image": "/img/yield_sign.png",
+    "options": ["Du har alltid företräde", "Du ska lämna företräde till korsande trafik", "Endast bilar från höger har företräde"],
+    "correct": "Du ska lämna företräde till korsande trafik"
+  },
+  {
+    "id": 13,
+    "category": "Vägmärken",
+    "text": "Vad betyder den här skylten?",
+    "image": "/img/no_parking.png",
+    "options": ["Parkering förbjuden", "Parkeringsplats", "Väjningsplikt"],
+    "correct": "Parkering förbjuden"
+  },
+  {
+    "id": 14,
+    "category": "Säkerhet",
+    "text": "När ska du använda bilbälte?",
+    "image": "",
+    "options": ["Endast på landsväg", "Alltid när bilen är i rörelse", "Endast när polisen ser dig"],
+    "correct": "Alltid när bilen är i rörelse"
+  },
+  {
+    "id": 15,
+    "category": "Trafikregler",
+    "text": "Vilken bil har företräde i en korsning utan skyltar?",
+    "image": "",
+    "options": ["Bilen till höger", "Bilen till vänster", "Den största bilen"],
+    "correct": "Bilen till höger"
+  },
+  {
+    "id": 16,
+    "category": "Miljö",
+    "text": "Vad innebär en katalysator i bilen?",
+    "image": "",
+    "options": ["Den ökar bränsleförbrukningen", "Den minskar farliga avgaser", "Den ökar motoreffekten"],
+    "correct": "Den minskar farliga avgaser"
+  },
+  {
+    "id": 17,
+    "category": "Trafikregler",
+    "text": "Vad betyder gul heldragen linje vid trottoarkanten?",
+    "image": "/img/no_stopping.png",
+    "options": ["Parkering förbjuden", "Stannande förbjudet", "Endast lastning tillåten"],
+    "correct": "Stannande förbjudet"
+  },
+  {
+    "id": 18,
+    "category": "Säkerhet",
+    "text": "Vad ska du göra om du kör på ett djur och det skadas?",
+    "image": "",
+    "options": ["Lämna platsen", "Meddela polisen", "Göm djuret i diket"],
+    "correct": "Meddela polisen"
+  },
+  {
+    "id": 19,
+    "category": "Fordonskännedom",
+    "text": "Vad påverkar bromssträckan mest?",
+    "image": "",
+    "options": ["Däckens skick och väglag", "Antalet passagerare", "Bilens färg"],
+    "correct": "Däckens skick och väglag"
+  },
+  {
+    "id": 20,
+    "category": "Miljö",
+    "text": "Vilken körning är mest bränslesnål?",
+    "image": "",
+    "options": ["Plan och lugn körning", "Snabb acceleration och hård inbromsning", "Köra på låg växel hela tiden"],
+    "correct": "Plan och lugn körning"
+  },
+{
+  "id": 21,
+  "category": "Trafikregler",
+  "text": "Du närmar dig en korsning med stopplikt, men sikten är mycket god och du ser ingen trafik på någon sida. Hur ska du agera?",
+  "image": "/img/stop_sign2.png",
+  "options": [
+    "Sakta in och kör om du tydligt ser att vägen är fri",
+    "Stanna helt vid stopplinjen, även om det är fritt, och sedan köra när det är säkert",
+    "Kör långsamt fram till korsningen och stanna endast om en bil närmar sig"
+  ],
+  "correct": "Stanna helt vid stopplinjen, även om det är fritt, och sedan köra när det är säkert"
+},
+{
+  "id": 22,
+  "category": "Säkerhet",
+  "text": "Vid vilken hastighet är risken störst att dödas som fotgängare vid en kollision med bil?",
+  "image": "",
+  "options": ["30 km/h", "50 km/h", "70 km/h"],
+  "correct": "70 km/h"
+},
+{
+  "id": 23,
+  "category": "Trafikregler",
+  "text": "Vad gäller vid möte i backe med skymd sikt?",
+  "image": "",
+  "options": ["Den som kör uppför har väjningsplikt", "Den som kör nedför ska stanna", "Ingen har väjningsplikt"],
+  "correct": "Den som kör nedför ska stanna"
+},
+{
+  "id": 24,
+  "category": "Miljö",
+  "text": "Vilket bränsle är bäst ur miljösynpunkt?",
+  "image": "",
+  "options": ["Bensin", "Diesel", "El eller biogas"],
+  "correct": "El eller biogas"
+},
+{
+  "id": 25,
+  "category": "Fordonskännedom",
+  "text": "Vilken vätska kontrolleras med en mätsticka i motorrummet?",
+  "image": "/img/oil_dipstick.png",
+  "options": ["Kylvätska", "Motorolja", "Bromsvätska"],
+  "correct": "Motorolja"
+},
+{
+  "id": 26,
+  "category": "Säkerhet",
+  "text": "Vad ska du göra om du får punktering på motorvägen?",
+  "image": "",
+  "options": ["Köra till närmaste avfart i låg fart", "Stanna på vägrenen och sätta ut varningstriangel", "Byta däck mitt i körfältet"],
+  "correct": "Stanna på vägrenen och sätta ut varningstriangel"
+},
+{
+  "id": 27,
+  "category": "Mörkerkörning",
+  "text": "När ska du blända av från helljus till halvljus vid möte?",
+  "image": "/img/headlights.png",
+  "options": ["när det mötande fordonet är så nära att du riskerar att blända föraren", "Precis när bilarna möts", "När det är cirka 200–300 meter kvar"],
+  "correct": "när det mötande fordonet är så nära att du riskerar att blända föraren"
+},
+{
+  "id": 28,
+  "category": "Trafikregler",
+  "text": "Vad kan du göra här?",
+  "image": "/img/green_arrow_right.png",
+  "options": ["Du får svänga höger trots rött, men måste lämna företräde", "Du får inte svänga höger vid rött", "Du måste vänta tills hela signalen blir grön"],
+  "correct": "Du får svänga höger trots rött, men måste lämna företräde"
+},
+{
+  "id": 29,
+  "category": "Säkerhet",
+  "text": "Vad är sant om krockkuddar (airbags)?",
+  "image": "/img/airbag.png",
+  "options": ["De ersätter bilbältet", "De fungerar endast tillsammans med bilbälte", "De fungerar bäst utan bilbälte"],
+  "correct": "De fungerar endast tillsammans med bilbälte"
+},
+{
+  "id": 30,
+  "category": "Miljö",
+  "text": "Vad påverkar bränsleförbrukningen mest?",
+  "image": "",
+  "options": ["Körstil och acceleration", "Bilens färg", "Luftfuktighet"],
+  "correct": "Körstil och acceleration"
+},
+{
+  "id": 31,
+  "category": "Halka",
+  "text": "När är vägarna oftast halast på vintern?",
+  "image": "/img/icy_road.png",
+  "options": ["Tidigt på morgonen och sent på kvällen", "Mitt på dagen", "När solen skiner starkt"],
+  "correct": "Tidigt på morgonen och sent på kvällen"
+},
+{
+  "id": 32,
+  "category": "Trafikregler",
+  "text": "Vilken hastighet gäller inom tättbebyggt område om inget annat anges?",
+  "image": "/img/1speed_limit_50.png",
+  "options": ["30 km/h", "50 km/h", "70 km/h"],
+  "correct": "50 km/h"
+},
+{
+  "id": 33,
+  "category": "Fordonskännedom",
+  "text": "Vad betyder det om bromsvarningslampan tänds under körning?",
+  "image": "/img/brake_warning.png",
+  "options": ["Det är normalt", "Kontrollera bromsvätskan omedelbart", "Stäng av lampan manuellt"],
+  "correct": "Kontrollera bromsvätskan omedelbart"
+},
+{
+  "id": 34,
+  "category": "Säkerhet",
+  "text": "Vilken är den största risken vid trötthet under körning?",
+  "image": "",
+  "options": ["Att du får tunnelseende", "Att du somnar vid ratten", "Att du kör för långsamt"],
+  "correct": "Att du somnar vid ratten"
+},
+{
+  "id": 35,
+  "category": "Trafikregler",
+  "text": "När måste du använda blinkers?",
+  "image": "",
+  "options": ["Vid sväng, filbyte och utfart från vägkant", "Endast vid sväng i korsning", "Endast på motorväg"],
+  "correct": "Vid sväng, filbyte och utfart från vägkant"
+},
+{
+  "id": 36,
+  "category": "Trafikregler",
+  "text": "Vad gäller när du ser skylten 'Gångfartsområde'?",
+  "image": "/img/walking_zone.png",
+  "options": ["Max 30 km/h och väjningsplikt mot fotgängare", "Du får köra i gångfart och har väjningsplikt mot gående", "Endast cyklar tillåtna"],
+  "correct": "Du får köra i gångfart och har väjningsplikt mot gående"
+},
+{
+  "id": 37,
+  "category": "Säkerhet",
+  "text": "När är det störst risk för vattenplaning?",
+  "image": "/img/wet_road.png",
+  "options": ["Vid höga hastigheter och mycket vatten", "Vid låg hastighet", "Vid torrt väglag"],
+  "correct": "Vid höga hastigheter och mycket vatten"
+},
+{
+  "id": 38,
+  "category": "Miljö",
+  "text": "Vad kan du göra för att minska utsläpp av koldioxid?",
+  "image": "",
+  "options": ["Planera körningen och undvika onödiga starter", "Köra med hög växel hela tiden", "Köra korta sträckor ofta"],
+  "correct": "Planera körningen och undvika onödiga starter"
+},
+{
+  "id": 39,
+  "category": "Trafikregler",
+  "text": "Vad innebär skylten med ett barn och en vuxen på blå bakgrund?",
+  "image": "/img/school_zone.png",
+  "options": ["Skolområde – sänk farten", "Lekplats förbjuden", "Endast gångtrafik förbjuden"],
+  "correct": "Skolområde – sänk farten"
+},
+{
+  "id": 40,
+  "category": "Trafikregler",
+  "text": "Du närmar dig en rondell. Vad gäller?",
+  "image": "/img/roundabout.png",
+  "options": ["Du ska lämna företräde åt fordon i rondellen", "Du har alltid företräde när du kör in", "Endast bussar har företräde"],
+  "correct": "Du ska lämna företräde åt fordon i rondellen"
+}
+]
