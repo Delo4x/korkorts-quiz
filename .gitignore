@@ -1,0 +1,10 @@
+# Backend data och hemliga filer
+backend/data/questions.json
+backend/data/*.json
+
+# Node-modules (standard)
+node_modules/
+
+# Loggar och temporära filer
+*.log
+.DS_Store

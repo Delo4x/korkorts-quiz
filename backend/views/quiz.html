@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <title>Körkortsquiz</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="quiz-container">
+    <h1>Körkortsquiz 🚗</h1>
+    <div id="question-box" class="question-box"></div>
+
+    <div class="quiz-nav">
+      <button id="prev" disabled>← Föregående</button>
+      <button id="next" disabled>Nästa →</button>
+      <button id="submit" style="display:none;">Lämna in</button>
+    </div>
+
+    <div id="result" class="result-box"></div>
+  </div>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    let questions = [];
+    let current = 0;
+    let answers = {};
+    let answered = {};
+
+    async function loadQuestions() {
+      const res = await fetch('/api/questions');
+      questions = await res.json();
+      showQuestion();
+    }
+
+    function showQuestion() {
+      const q = questions[current];
+      const box = document.getElementById('question-box');
+      if (!q) return;
+
+      box.innerHTML = `
+        <h2>${current + 1}. ${q.text}</h2>
+        ${q.image ? `<img src="${q.image}" alt="frågebild" class="question-image">` : ""}
+        ${q.options
+          .map(
+            (opt) => `
+          <button 
+            class="option ${answers[q.id] === opt ? 'selected' : ''}" 
+            onclick="selectOption('${escapeQuotes(opt)}')">
+            ${opt}
+          </button>`
+          )
+          .join("")}
+      `;
+
+      document.getElementById("prev").disabled = current === 0;
+      document.getElementById("next").disabled = !answered[q.id];
+      document.getElementById("next").style.display =
+        current === questions.length - 1 ? "none" : "inline-block";
+      document.getElementById("submit").style.display =
+        current === questions.length - 1 ? "inline-block" : "none";
+    }
+
+    // escape svenska tecken och citattecken
+    function escapeQuotes(str) {
+      return str.replace(/'/g, "\\'").replace(/"/g, '\\"');
+    }
+
+    window.selectOption = (opt) => {
+      const q = questions[current];
+      if (answered[q.id]) return; // redan besvarad
+
+      const buttons = document.querySelectorAll(".option");
+      answers[q.id] = opt;
+      answered[q.id] = true;
+
+      // normalisera jämförelse (ta bort extra mellanslag)
+      const normalize = (s) => s.replace(/\s+/g, " ").trim();
+
+      buttons.forEach((btn) => {
+        btn.disabled = true;
+        const text = normalize(btn.textContent);
+
+        if (normalize(q.correct) === text) {
+          btn.classList.add("correct");
+        } else if (normalize(opt) === text && text !== normalize(q.correct)) {
+          btn.classList.add("wrong");
+        }
+      });
+
+      document.getElementById("next").disabled = false;
+    };
+
+    document.getElementById("next").addEventListener("click", () => {
+      current++;
+      showQuestion();
+    });
+
+    document.getElementById("prev").addEventListener("click", () => {
+      if (current > 0) current--;
+      showQuestion();
+    });
+
+    document.getElementById("submit").addEventListener("click", () => {
+      if (Object.keys(answered).length !== questions.length)
+        return alert("Du måste svara på alla frågor!");
+
+      let correct = 0;
+      questions.forEach((q) => {
+        if (answers[q.id] === q.correct) correct++;
+      });
+
+      document.querySelector(".quiz-nav").style.display = "none";
+      document.getElementById("question-box").style.display = "none";
+      document.getElementById("result").innerHTML = `
+        <h2>Resultat</h2>
+        <p>Du fick <strong>${correct}</strong> av <strong>${questions.length}</strong> rätt ✅</p>
+        <button onclick="location.href='/'">Tillbaka till startsidan</button>
+      `;
+    });
+
+    loadQuestions();
+  });
+</script>
+</body>
+</html>
