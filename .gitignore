@@ -1,6 +1,6 @@
-# Backend data och hemliga filer
-backend/data/questions.json
-backend/data/*.json
+# # Backend data och hemliga filer
+# backend/data/questions.json
+# backend/data/*.json
 
 # Node-modules (standard)
 node_modules/

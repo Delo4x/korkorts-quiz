@@ -2,10 +2,10 @@
   {
     "id": 1,
     "category": "Vägmärken",
-    "text": "Vad betyder detta vägmärke?",
-    "image": "/img/stop_sign1.png",
-    "options": ["Stopp – du måste stanna helt", "Väjningsplikt", "Parkering förbjuden"],
-    "correct": "Stopp – du måste stanna helt"
+    "text": "Vad ska du särskilt tänka på när du passerat vägmärket på bilden om väglaget är halt?",
+    "image": "/img/downhill_10_percent.png",
+    "options": ["Att bilen lätt kan råka få sladd eftersom vägen lutar kraftigt i sidled", "Att bromssträckan kan bli lång eftersom utförsbacken har en kraftig lutning", "Att hjulen kan börja slira eftersom uppförsbacken är kraftig", "Att köra långsamt, vägen ger bara 10 % av normalt väggrepp"],
+    "correct": "Att bromssträckan kan bli längre eftersom nedförsbacken är brant"
   },
   {
     "id": 2,
@@ -18,9 +18,9 @@
   {
     "id": 3,
     "category": "Trafikregler",
-    "text": "Vad ska du göra när trafikljuset visar rött?",
-    "image": "/img/traffic_light_red.jpg",
-    "options": ["Sakta ner men kör vidare", "Stanna före stopplinjen", "Kör om det inte kommer någon"],
+    "text": "Bilden är tagen inifrån din bil. Det är januari månad och en plusgrad ute. Hur mycket längre kan du räkna med att bromssträckan blir jämfört med bromssträckan på torr asfalt med sommardäck?",
+    "image": "/img/Ishalt.jpg",
+    "options": ["Lika lång", "Hälften så lång", "Dubbelt så lång","Mer än dubbelt så lång" ],
     "correct": "Stanna före stopplinjen"
   },
   {
@@ -66,7 +66,7 @@
   {
     "id": 9,
     "category": "Säkerhet",
-    "text": "Vad bör du göra om du känner dig trött under körning?",
+    "text": "Du kör på en huvudled och ser det vägmärke som finns på bilden. Vad innebär märket?",
     "image": "",
     "options": ["Dricka kaffe och fortsätta köra", "Öppna fönstret", "Stanna och vila"],
     "correct": "Stanna och vila"
@@ -90,11 +90,16 @@
   {
     "id": 12,
     "category": "Trafikregler",
-    "text": "Vad gäller vid väjningsplikt?",
-    "image": "/img/yield_sign.png",
-    "options": ["Du har alltid företräde", "Du ska lämna företräde till korsande trafik", "Endast bilar från höger har företräde"],
-    "correct": "Du ska lämna företräde till korsande trafik"
-  },
+    "text": "Du kör på en huvudled och ser vägmärket på bilden. Vad innebär märket?",
+    "image": "/img/side_road_right.png",
+    "options": [
+    "Att du bör minska farten eftersom det kommer en korsning där högerregeln gäller",
+    "Att du inte behöver minska farten eftersom fordon på den korsande vägen har väjningsplikt",
+    "Att du bör minska farten eftersom det kommer en korsning där du har väjningsplikt mot fordon på den korsande vägen",
+    "Att du bör minska farten eftersom förare på den korsande vägen kan ha dålig sikt"
+  ],
+  "correct": "Att du inte behöver minska farten eftersom fordon på den korsande vägen har väjningsplikt"
+},
   {
     "id": 13,
     "category": "Vägmärken",
@@ -129,19 +134,24 @@
   },
   {
     "id": 17,
-    "category": "Trafikregler",
-    "text": "Vad betyder gul heldragen linje vid trottoarkanten?",
-    "image": "/img/no_stopping.png",
-    "options": ["Parkering förbjuden", "Stannande förbjudet", "Endast lastning tillåten"],
-    "correct": "Stannande förbjudet"
-  },
+    "category": "Säkerhet",
+  "text": "En bil körs i 90 km/h. Hur långt rullar den på 1 sekund?",
+  "image": "",
+  "options": [
+    "15 meter",
+    "21 meter",
+    "25 meter",
+    "30 meter"
+  ],
+  "correct": "25 meter"
+},
   {
     "id": 18,
     "category": "Säkerhet",
-    "text": "Vad ska du göra om du kör på ett djur och det skadas?",
+    "text": "För vilken av följande förseelser ska polisen omhänderta körkortet på platsen för brottet?",
     "image": "",
-    "options": ["Lämna platsen", "Meddela polisen", "Göm djuret i diket"],
-    "correct": "Meddela polisen"
+    "options": ["Om föraren kört 10 km/h för fort på en 30-sträcka", "Om föraren kört 20 km/h för fort på en 70-sträcka", "Om föraren parkerat för nära en vägkorsning", "Om föraren kört om strax före ett obevakat övergångsställe"],
+    "correct": "Om föraren kört om strax före ett obevakat övergångsställe"
   },
   {
     "id": 19,
